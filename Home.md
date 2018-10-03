@@ -6,3 +6,4 @@
 - [ ] Set desktop background
 - [ ] Set splash screen?
 - [ ] One line installer
+- [ ] Set Chromium homepage to coding guide project
