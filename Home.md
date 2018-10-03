@@ -1,0 +1,8 @@
+- [x] Raspbian version check
+- [x] Apt packages
+- [x] pip packages
+- [ ] pip package versions
+- [ ] Desktop backgrounds
+- [ ] Set desktop background
+- [ ] Set splash screen?
+- [ ] One line installer
