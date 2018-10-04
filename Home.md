@@ -1,9 +1,9 @@
 - [x] Raspbian version check
 - [x] Apt packages
 - [x] pip packages
-- [ ] pip package versions
+- [x] pip package versions
 - [ ] Desktop backgrounds
-- [ ] Set desktop background
+- [x] Set desktop background
 - [ ] Set splash screen?
 - [ ] One line installer
 - [ ] Set Chromium homepage to coding guide project
